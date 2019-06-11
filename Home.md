@@ -1,4 +1,3 @@
-## Tipología y ciclo de vida de los datos
 # Práctica 2 Titanic: Machine Learning from Disaster 
 # Preprocesado y análisis sobre el dataset Titanic
 # Autores 
