@@ -19,11 +19,6 @@ Este proyecto de preprocesado y análisis del dataset del [Titanic](https://www.
     prac2.Rmd:
     viene a ser el código en formato rmarkdown que va a generar el pdf de respuestas.
 
-    practica 2.ipynb:
-    desde un principio, los primeros puntos se intentaron abordar en python pero al final nos decantamos por desarrollar 
-    en R la totalidad del proyecto, en este fichero hasta el punto del tratamiento de los valores extremos está realizado 
-    con Python. 
-    
     prac2.Rmd:
     es el fichero de código en R donde se ha desarrollado todo el proyecto
     
